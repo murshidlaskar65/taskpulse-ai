@@ -1,0 +1,12 @@
+{
+  "name": "taskpulse-ai",
+  "version": "1.0.0",
+  "description": "TaskPulse AI - Final Year Full-Stack Intelligent To-Do Application (React, Node.js, Express, SQLite, AI)",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start:backend": "node backend/server.js",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "node --test backend/tests/api.test.js"
+  }
+}

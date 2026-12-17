@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskPulse AI — Final Year Project Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 22mm 20mm 22mm 20mm;
+    }
+    body {
+      font-family: "Times New Roman", Georgia, serif;
+      color: #111827;
+      line-height: 1.65;
+      font-size: 12pt;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px;
+      background: #fff;
+    }
+    h1, h2, h3 {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #0f172a;
+    }
+    h1 { font-size: 20pt; margin-bottom: 8px; }
+    h2 {
+      font-size: 15pt;
+      border-bottom: 2px solid #4f46e5;
+      padding-bottom: 4px;
+      margin-top: 28px;
+    }
+    h3 { font-size: 12.5pt; margin-top: 18px; }
+    .cover {
+      text-align: center;
+      padding: 40px 20px;
+      border: 2px solid #1e293b;
+      min-height: 820px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cover-title {
+      font-size: 22pt;
+      font-weight: bold;
+      color: #1e1b4b;
+      margin: 18px 0;
+    }
+    .page-break {
+      page-break-before: always;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 10.5pt;
+    }
+    th, td {
+      border: 1px solid #94a3b8;
+      padding: 7px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #eef2ff;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    code, pre {
+      font-family: Consolas, "Courier New", monospace;
+      background: #f1f5f9;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 10pt;
+    }
+    pre {
+      padding: 12px;
+      overflow-x: auto;
+      border: 1px solid #cbd5e1;
+      white-space: pre-wrap;
+    }
+    .sig-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 60px;
+      gap: 40px;
+    }
+    .sig-box {
+      width: 45%;
+      border-top: 1px solid #334155;
+      padding-top: 8px;
+      text-align: center;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      background: #1e1b4b;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 10.5pt;
+    }
+    .toolbar button {
+      background: #6366f1;
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    @media print {
+      .toolbar { display: none; }
+      body { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span><strong>TaskPulse AI — College Project Report (A4 Print-Ready)</strong> — Edit bracketed placeholders if needed, then click Print / Save as PDF.</span>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <section class="cover">
+    <div>
+      <p style="font-size: 13pt; font-weight: bold; letter-spacing: 0.04em;">[YOUR COLLEGE / UNIVERSITY NAME]</p>
+      <p style="font-size: 11pt;">DEPARTMENT OF COMPUTER SCIENCE &amp; ENGINEERING</p>
+    </div>
+
+    <div>
+      <p style="font-size: 11pt; font-style: italic;">A Final Year Project Report On</p>
+      <div class="cover-title">TASKPULSE AI: AN INTELLIGENT FULL-STACK TASK &amp; PRODUCTIVITY MANAGEMENT SYSTEM</div>
+      <p style="font-size: 11.5pt;">Submitted in partial fulfillment of the requirements for the award of the degree of</p>
+      <p style="font-size: 13pt; font-weight: bold;">BACHELOR OF TECHNOLOGY / BCA / MCA<br/>IN COMPUTER SCIENCE &amp; ENGINEERING</p>
+    </div>
+
+    <div style="text-align: left; max-width: 480px; margin: 0 auto; font-size: 11.5pt;">
+      <p><strong>Submitted By:</strong> [Your Full Name]</p>
+      <p><strong>University Roll No.:</strong> [Your Roll Number]</p>
+      <p><strong>Registration No.:</strong> [Your Registration Number]</p>
+      <p><strong>Under the Guidance of:</strong> [Project Guide Name &amp; Designation]</p>
+    </div>
+
+    <div>
+      <p style="font-weight: bold;">ACADEMIC SESSION: 2026 – 2027</p>
+    </div>
+  </section>
+
+  <div class="page-break"></div>
+  <h2>CERTIFICATE</h2>
+  <p>
+    This is to certify that the project entitled <strong>"TaskPulse AI: An Intelligent Full-Stack Task &amp; Productivity Management System"</strong>
+    submitted by <strong>[Your Full Name]</strong> (Roll No.: <strong>[Your Roll Number]</strong>) in partial fulfillment of the requirements
+    for the degree in Computer Science &amp; Engineering at <strong>[Your College / University Name]</strong> is a bonafide record of work carried out
+    under my supervision during the academic session <strong>2026–2027</strong>.
+  </p>
+  <div class="sig-row">
+    <div class="sig-box">Project Guide Signature<br/><small>[Guide Name]</small></div>
+    <div class="sig-box">Head of Department (HOD)<br/><small>[HOD Name]</small></div>
+  </div>
+
+  <h2 style="margin-top: 48px;">DECLARATION</h2>
+  <p>
+    I hereby declare that the project work presented in this report entitled <strong>"TaskPulse AI"</strong> is original work carried out by me
+    and has not been submitted previously to any other university or institution for the award of any degree or diploma.
+  </p>
+  <p style="margin-top: 32px;"><strong>Student Signature:</strong> ______________________ &nbsp;&nbsp;&nbsp; <strong>Date:</strong> _______________</p>
+
+  <div class="page-break"></div>
+  <h2>ABSTRACT</h2>
+  <p>
+    Modern students and developers manage multiple concurrent coursework deliverables, coding sprints, and personal deadlines.
+    Traditional to-do list applications operate merely as passive checklists, lacking intelligent prioritization, task decomposition,
+    and integrated focus analytics. <strong>TaskPulse AI</strong> solves this by combining a <strong>React 18 (Vite)</strong> single-page UI,
+    a modular <strong>Node.js + Express</strong> REST API secured with <code>crypto.scryptSync</code> and HS256 JWT authentication, a relational
+    <strong>SQLite (<code>node:sqlite</code>)</strong> database, and a <strong>Hybrid AI Productivity Engine</strong>.
+  </p>
+  <p>
+    The platform delivers Natural Language Task Parsing, 1-click AI Subtask Decomposition, multi-factor Priority Scoring (0–100),
+    an interactive Drag-and-Drop Kanban Board, a Pomodoro Focus Timer logged to SQLite, and live productivity analytics.
+    A deterministic Local NLP &amp; Heuristic Engine guarantees 100% offline reliability during demonstrations while supporting optional
+    Google Gemini cloud upgrades via <code>GEMINI_API_KEY</code>.
+  </p>
+
+  <h2>CHAPTER 1: INTRODUCTION</h2>
+  <h3>1.1 Problem Statement</h3>
+  <ul>
+    <li><strong>Manual Input Friction:</strong> Traditional apps require filling out multiple dropdowns for priority, category, and dates.</li>
+    <li><strong>Lack of Task Breakdown:</strong> Broad goals cause procrastination when not split into concrete subtasks.</li>
+    <li><strong>Static Sorting:</strong> Lists ignore combined deadline urgency, priority weight, and quick-win effort.</li>
+    <li><strong>Fragmented Tools:</strong> Users switch between separate Kanban boards, Pomodoro timers, and analytics apps.</li>
+  </ul>
+  <h3>1.2 Objectives</h3>
+  <ul>
+    <li>Build a responsive Dark/Light themed React dashboard with List, Kanban, Analytics, and AI Studio views.</li>
+    <li>Implement secure multi-user REST APIs with salted password hashing and JWT access control.</li>
+    <li>Design a normalized SQLite schema with foreign-key cascading across <code>users</code>, <code>tasks</code>, <code>subtasks</code>, and <code>ai_logs</code>.</li>
+    <li>Integrate a Hybrid AI engine for natural language parsing, subtask generation, task prioritization, and coaching.</li>
+  </ul>
+
+  <div class="page-break"></div>
+  <h2>CHAPTER 2: COMPARATIVE ANALYSIS &amp; SRS</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Capability</th>
+        <th>Basic To-Do Apps</th>
+        <th>Kanban Tools</th>
+        <th>TaskPulse AI (Proposed)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Subtasks &amp; Progress Bars</td><td>Limited</td><td>Yes</td><td><strong>Yes</strong></td></tr>
+      <tr><td>Drag-and-Drop Kanban Board</td><td>No</td><td>Yes</td><td><strong>Yes</strong></td></tr>
+      <tr><td>Natural Language AI Task Parser</td><td>Rare / Paid</td><td>No</td><td><strong>Yes (Built-in)</strong></td></tr>
+      <tr><td>AI Subtask Breakdown &amp; Scorer</td><td>No</td><td>Paid Add-on</td><td><strong>Yes (1-Click)</strong></td></tr>
+      <tr><td>Pomodoro Timer Logged to DB</td><td>No</td><td>No</td><td><strong>Yes (SQLite)</strong></td></tr>
+      <tr><td>Offline-Capable AI Fallback</td><td>No</td><td>No</td><td><strong>Yes (local-ai)</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Technology Stack &amp; Requirements</h3>
+  <table>
+    <thead>
+      <tr><th>Layer</th><th>Technology &amp; Version</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Frontend UI</td><td>React 18.3.1, Vite 6.0.5, Lucide React 0.469.0</td><td>SPA Views, Kanban, Analytics, Focus Dock</td></tr>
+      <tr><td>Backend API</td><td>Node.js v24.18.1, Express 4.21.2, CORS 2.8.5</td><td>REST Endpoints, Auth Middleware, Static Hosting</td></tr>
+      <tr><td>Database</td><td>SQLite via native <code>node:sqlite</code></td><td>Relational Storage with Foreign Keys &amp; WAL Mode</td></tr>
+      <tr><td>Security</td><td><code>crypto.scryptSync</code> + HMAC-SHA256 JWT</td><td>Salted Password Hashing &amp; Stateless Auth</td></tr>
+      <tr><td>AI Engine</td><td>Hybrid Local NLP + Optional Google Gemini API</td><td>Task Parsing, Breakdown, Scoring, Chat Coach</td></tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>CHAPTER 3: SYSTEM ARCHITECTURE &amp; DATABASE DESIGN</h2>
+  <pre>
++------------------------+       REST JSON + JWT       +-----------------------------+
+|   React 18 + Vite UI   | &lt;-------------------------&gt; |   Express.js REST API       |
+| - List &amp; Kanban Board  |                             | - /api/auth, /api/tasks     |
+| - Analytics &amp; Timer    |                             | - /api/analytics, /api/ai   |
++------------------------+                             +--------------+--------------+
+                                                                      |
+                         +--------------------------------------------+--------------------------------------------+
+                         v                                                                                         v
+          +------------------------------+                                                          +------------------------------+
+          |      SQLite Database         |                                                          |      Hybrid AI Engine        |
+          | - users (PK id, email UK)    |                                                          | - Local NLP &amp; Urgency Scorer |
+          | - tasks (FK user_id)         |                                                          | - Optional Gemini 2.0 Flash  |
+          | - subtasks (FK task_id)      |                                                          +------------------------------+
+          | - ai_logs (FK user_id)       |
+          +------------------------------+
+  </pre>
+
+  <h3>Relational Database Schema</h3>
+  <table>
+    <thead>
+      <tr><th>Table Name</th><th>Primary / Foreign Keys</th><th>Key Columns</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>users</code></td><td>PK: <code>id</code></td><td><code>name</code>, <code>email (UNIQUE)</code>, <code>password_hash</code>, <code>role</code>, <code>created_at</code></td></tr>
+      <tr><td><code>tasks</code></td><td>PK: <code>id</code>, FK: <code>user_id -&gt; users(id)</code></td><td><code>title</code>, <code>status</code>, <code>priority</code>, <code>category</code>, <code>due_date</code>, <code>estimated_minutes</code>, <code>focus_minutes_logged</code>, <code>ai_generated</code></td></tr>
+      <tr><td><code>subtasks</code></td><td>PK: <code>id</code>, FK: <code>task_id -&gt; tasks(id)</code></td><td><code>title</code>, <code>is_done</code>, <code>sort_order</code></td></tr>
+      <tr><td><code>ai_logs</code></td><td>PK: <code>id</code>, FK: <code>user_id -&gt; users(id)</code></td><td><code>feature</code>, <code>prompt</code>, <code>response_summary</code>, <code>provider</code>, <code>created_at</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>CHAPTER 4: REST API SPECIFICATION &amp; TESTING RESULTS</h2>
+  <table>
+    <thead>
+      <tr><th>Test ID</th><th>Module / Endpoint</th><th>Expected Behavior</th><th>Result</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>TC-01</td><td><code>GET /api/health</code></td><td>Returns HTTP 200, SQLite status &amp; counts</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-02</td><td>Auth Guard (<code>GET /api/tasks</code>)</td><td>Rejects unauthenticated request with HTTP 401</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-03</td><td>Register &amp; Login</td><td>Issues valid HS256 JWT; hashes password with scrypt</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-04</td><td><code>POST /api/ai/parse-task</code></td><td>Extracts title, urgent priority, Study category, 45m</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-05</td><td><code>POST /api/ai/breakdown</code></td><td>Returns 3–6 domain-appropriate subtasks</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-06</td><td>Task &amp; Subtask CRUD</td><td>Persists task, toggles subtask, deletes cleanly</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-07</td><td>Focus &amp; Analytics</td><td>Logs 25m focus time and updates Productivity Score</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-08</td><td>AI Prioritizer &amp; Coach</td><td>Ranks pending tasks (0–100) &amp; answers user prompt</td><td><strong>PASS</strong></td></tr>
+      <tr><td>TC-09</td><td><code>vite build</code></td><td>Compiles React production bundle with 0 errors</td><td><strong>PASS</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h2>CHAPTER 5: CONCLUSION &amp; FUTURE SCOPE</h2>
+  <p>
+    <strong>TaskPulse AI</strong> demonstrates a complete, production-structured full-stack architecture suitable for final-year
+    computer science evaluation. By uniting React JS, Express REST APIs, zero-config SQLite persistence, Pomodoro time tracking,
+    and a reliable Hybrid AI engine, it turns passive task checklists into an actionable productivity platform.
+  </p>
+  <p><strong>Future Enhancements:</strong> Voice-to-Task speech input, real-time WebSocket team boards, Google Calendar synchronization, and PDF/CSV analytics exports.</p>
+
+  <h2>REFERENCES</h2>
+  <ol>
+    <li>React Official Documentation — <code>https://react.dev</code></li>
+    <li>Vite Frontend Tooling — <code>https://vite.dev</code></li>
+    <li>Express.js Web Framework — <code>https://expressjs.com</code></li>
+    <li>Node.js Built-in SQLite Module — <code>https://nodejs.org/api/sqlite.html</code></li>
+    <li>Google Gemini Developer Docs — <code>https://ai.google.dev/docs</code></li>
+  </ol>
+
+</body>
+</html>
